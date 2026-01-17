@@ -1,6 +1,8 @@
 import "./App.css";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import CompanyLogo from "./components/Companylogo";
+
 
 function App() {
   return (
@@ -12,6 +14,7 @@ function App() {
       <div className="overflow-hidden">
         <Navbar />
         <Hero />
+        <CompanyLogo />
       </div>
     </main>
   );
