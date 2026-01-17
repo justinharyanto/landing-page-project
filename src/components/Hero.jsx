@@ -1,4 +1,5 @@
 import React from "react";
+import heroImage from "../assets/hero-image.png";
 
 const Hero = () => {
   return (
@@ -48,7 +49,15 @@ const Hero = () => {
       </div>
 
       {/* right column */}
-      <div className="w-full md:w-21/40 space-y-8">right col</div>
+      <div className="w-full md:w-21/40 mt-16 md:mt-0 pl-0 md:pl-12">
+        <div className="relative">
+          <img
+            src={heroImage}
+            alt="hero image"
+            className="rounded-lg relative z-10 hover:scale-[1.02] transition-transform duration-300"
+          />
+        </div>
+      </div>
     </section>
   );
 };
