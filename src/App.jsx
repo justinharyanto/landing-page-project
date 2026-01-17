@@ -2,6 +2,7 @@ import "./App.css";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import CompanyLogo from "./components/Companylogo";
+import PurposeSection from "./components/PurposeSection";
 
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
         <Navbar />
         <Hero />
         <CompanyLogo />
+        <PurposeSection />
       </div>
     </main>
   );
