@@ -4,6 +4,7 @@ import Hero from "./components/Hero";
 import CompanyLogo from "./components/Companylogo";
 import PurposeSection from "./components/PurposeSection";
 import FeaturesSection from "./components/FeaturesSection";
+import ScheduleSection from "./components/ScheduleSection";
 
 
 function App() {
@@ -18,7 +19,8 @@ function App() {
         <Hero />
         <CompanyLogo />
         <PurposeSection />
-        <FeaturesSection />
+        <FeaturesSection /> 
+        <ScheduleSection />
       </div>
     </main>
   );
